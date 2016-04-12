@@ -6,10 +6,15 @@ git <command-name> --help
 
 ### Ref
 每次提交都有个指针相对应, 此称之为Ref.
+
 分支名称用于表示这个分支上最新的提交. 比如:
+
 master对应master分支上最新的提交
+
 master~1(也可以用master^)表示分支最新提交的上次提交
+
 master~2(也可以用master^^)表示分支最新提交的上上次提交
+
 HEAD代表当前分支的最新提交. 因此如果当前分支为master, 则master和HEAD指引的是相同的提交.
 
 ### 避免数据丢失
